@@ -1,0 +1,7 @@
+{
+  "tool_name": "Bash",
+  "tool_input_preview": "{\"command\":\"npm run typecheck 2>&1 && npm run test:coverage 2>&1\",\"description\":\"Typecheck and test llm-cost-sentinel\"}",
+  "error": "Exit code 1\n\n> llm-cost-sentinel@1.0.0 typecheck\n> tsc --noEmit\n\n\n> llm-cost-sentinel@1.0.0 test:coverage\n> jest --coverage\n\nPASS src/__tests__/pricing.test.ts\nPASS src/__tests__/tracker.test.ts\nPASS src/__tests__/budget.test.ts\n-----------------|---------|----------|---------|---------|-------------------\nFile             | % Stmts | % Branch | % Funcs | % Lines | Uncovered Line #s \n-----------------|---------|----------|---------|---------|-------------------\nAll files        |   37.29 |      ...",
+  "timestamp": "2026-06-03T11:31:51.013Z",
+  "retry_count": 1
+}

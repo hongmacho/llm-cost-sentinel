@@ -1,0 +1,28 @@
+{
+  "name": "llm-cost-sentinel",
+  "version": "1.0.0",
+  "description": "CLI tool to track and alert on LLM API costs — provider-agnostic, project-level budgets",
+  "main": "dist/index.js",
+  "bin": { "sentinel": "dist/index.js" },
+  "scripts": {
+    "build": "tsc",
+    "test": "jest",
+    "test:coverage": "jest --coverage",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": ["llm", "cli", "cost", "monitoring", "anthropic", "openai"],
+  "author": "hongpaul",
+  "license": "MIT",
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "cli-table3": "^0.6.3",
+    "commander": "^12.1.0"
+  },
+  "devDependencies": {
+    "@types/jest": "^29.5.12",
+    "@types/node": "^24.0.0",
+    "jest": "^29.7.0",
+    "ts-jest": "^29.2.0",
+    "typescript": "^5.5.0"
+  }
+}
